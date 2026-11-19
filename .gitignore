@@ -1,0 +1,7 @@
+eigenface/facial_data/test/*
+eigenface/facial_data/train/*
+mnistvae/data/test/*
+mnistvae/data/train/*
+mnistvae/data/*.txt
+.venv/
+AGENTS.md
