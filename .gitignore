@@ -4,4 +4,9 @@ mnistvae/data/test/*
 mnistvae/data/train/*
 mnistvae/data/*.txt
 .venv/
+__pycache__/
+*.py[cod]
 AGENTS.md
+cs520_hw3.egg-info/
+out/p1/*.png
+mnistvae/model/VAE.pt

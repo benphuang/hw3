@@ -1,0 +1,57 @@
+{
+  "training_images": 143,
+  "test_images": 11,
+  "selected_test_image": "subject15.normal",
+  "selected_test_reason": "clear frontal face with neutral expression",
+  "image_width": 80,
+  "image_height": 60,
+  "pixels_per_image": 4800,
+  "dtype": "float64",
+  "centered_numerical_rank": 134,
+  "uncentered_numerical_rank": 135,
+  "rank_tolerance": "max(matrix.shape) * float64_epsilon * largest_singular_value",
+  "centered_first_10_eigenvalues": [
+    5912330.709848,
+    3071858.8532879436,
+    1934419.0736238474,
+    1515199.9053234318,
+    1005162.5285249718,
+    865703.0612749304,
+    581581.6197927688,
+    510870.5631917626,
+    403610.6372832159,
+    310843.47402109765
+  ],
+  "uncentered_first_10_eigenvalues": [
+    174664320.6143999,
+    5784010.089242453,
+    2166897.921642285,
+    1513374.412780984,
+    1117694.44137372,
+    907111.0719665219,
+    581944.7388386686,
+    543277.6558609687,
+    429541.0738146532,
+    323837.7098204488
+  ],
+  "cosine_uncentered_pc1_mean_face": 0.9999749963942385,
+  "minimum_uncentered_M_matching_centered_M10_mse": 12,
+  "minimum_uncentered_M_matching_centered_M100_mse": 102,
+  "mse": {
+    "centered": {
+      "2": 1725.955383446602,
+      "10": 1068.464058865922,
+      "100": 619.4620065197117,
+      "1000": 572.7297302503849,
+      "4000": 572.7297302503849
+    },
+    "uncentered": {
+      "2": 2098.2125826564306,
+      "10": 1083.9004186907619,
+      "100": 624.8897092220591,
+      "1000": 572.6795978037281,
+      "4000": 572.6795978037281
+    }
+  },
+  "seed": 0
+}

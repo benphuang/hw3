@@ -1,0 +1,20 @@
+CS520 Homework 3 Problem 1: Eigenface results
+Training images N: 143
+Test images: 11
+Image size: 80 x 60 pixels (D=4800)
+Input dtype: float64
+Selected test image: subject15.normal (clear frontal face with neutral expression)
+Numerical rank: centered=134; uncentered=135
+Centered eigenvalues (top 10): 5912330.7, 3071858.9, 1934419.1, 1515199.9, 1005162.5, 865703.06, 581581.62, 510870.56, 403610.64, 310843.47
+Uncentered eigenvalues (top 10): 1.7466432e+08, 5784010.1, 2166897.9, 1513374.4, 1117694.4, 907111.07, 581944.74, 543277.66, 429541.07, 323837.71
+Cosine similarity (uncentered PC1, mean face): 0.99997500
+MSE by requested component count:
+M, centered MSE, uncentered MSE, centered used, uncentered used
+2, 1725.95538345, 2098.21258266, 2, 2
+10, 1068.46405887, 1083.90041869, 10, 10
+100, 619.46200652, 624.88970922, 100, 100
+1000, 572.72973025, 572.67959780, 134, 135
+4000, 572.72973025, 572.67959780, 134, 135
+Smallest uncentered M matching centered M=10 MSE: 12
+Smallest uncentered M matching centered M=100 MSE: 102
+M=1000 and M=4000 are capped at the available nonzero SVD components; no arbitrary null-space vectors are added.
