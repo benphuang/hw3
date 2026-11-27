@@ -1,0 +1,14 @@
+CS520 Homework 3 Problem 1: full-basis eigenface results
+Training images N: 143
+Image size: 80 x 60 pixels (D=4800)
+Selected test image: subject15.normal
+Numerical rank: centered=134; uncentered=135
+Full basis size: centered=4800; uncentered=4800
+Every right singular vector is retained, including numerical near-null and exact null directions.
+M, centered MSE, uncentered MSE, centered used, uncentered used
+2, 1725.95538345, 2098.21258266, 2, 2
+10, 1068.46405887, 1083.90041869, 10, 10
+100, 619.46200652, 624.88970922, 100, 100
+1000, 495.82315454, 496.30398438, 1000, 1000
+4000, 123.37387443, 123.83880030, 4000, 4000
+M=1000 and M=4000 include different numbers of arbitrary null-space directions, so their full-basis projections can differ.

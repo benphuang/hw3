@@ -9,4 +9,5 @@ __pycache__/
 AGENTS.md
 cs520_hw3.egg-info/
 out/p1/*.png
+out/p1_full_basis/*.png
 mnistvae/model/VAE.pt

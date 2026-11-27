@@ -1,0 +1,30 @@
+{
+  "training_images": 143,
+  "test_images": 11,
+  "selected_test_image": "subject15.normal",
+  "image_width": 80,
+  "image_height": 60,
+  "pixels_per_image": 4800,
+  "centered_numerical_rank": 134,
+  "uncentered_numerical_rank": 135,
+  "centered_basis_components": 4800,
+  "uncentered_basis_components": 4800,
+  "basis_description": "All D right singular vectors are retained; eigenvalues beyond min(N, D) are zero. Numerical-rank truncation is not applied.",
+  "mse": {
+    "centered": {
+      "2": 1725.955383446602,
+      "10": 1068.464058865922,
+      "100": 619.4620065197122,
+      "1000": 495.82315453507357,
+      "4000": 123.37387443255147
+    },
+    "uncentered": {
+      "2": 2098.2125826564284,
+      "10": 1083.900418690761,
+      "100": 624.8897092220598,
+      "1000": 496.30398438021984,
+      "4000": 123.83880030405128
+    }
+  },
+  "seed": 0
+}
